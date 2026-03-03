@@ -1,0 +1,39 @@
+{
+  "files_in_context": [
+    {
+      "path": "test_httpstat.py",
+      "record_state": "active",
+      "record_source": "read_tool",
+      "cline_read_date": 1772500940412,
+      "cline_edit_date": null,
+      "user_edit_date": null
+    },
+    {
+      "path": "httpstat.py",
+      "record_state": "active",
+      "record_source": "cline_edited",
+      "cline_read_date": 1772500979582,
+      "cline_edit_date": 1772500979582,
+      "user_edit_date": null
+    }
+  ],
+  "model_usage": [
+    {
+      "ts": 1772500919483,
+      "model_id": "local-120b",
+      "model_provider_id": "openai",
+      "mode": "act"
+    }
+  ],
+  "environment_history": [
+    {
+      "ts": 1772500919481,
+      "os_name": "linux",
+      "os_version": "6.8.0-101-generic",
+      "os_arch": "x64",
+      "host_name": "Cline CLI - Node.js",
+      "host_version": "2.5.0",
+      "cline_version": "3.67.1"
+    }
+  ]
+}

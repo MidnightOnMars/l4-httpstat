@@ -1,0 +1,63 @@
+{
+  "files_in_context": [
+    {
+      "path": "httpstat.py",
+      "record_state": "stale",
+      "record_source": "read_tool",
+      "cline_read_date": 1772501178947,
+      "cline_edit_date": null,
+      "user_edit_date": null
+    },
+    {
+      "path": "httpstat.py",
+      "record_state": "stale",
+      "record_source": "cline_edited",
+      "cline_read_date": 1772501232336,
+      "cline_edit_date": 1772501232336,
+      "user_edit_date": null
+    },
+    {
+      "path": "httpstat.py",
+      "record_state": "stale",
+      "record_source": "cline_edited",
+      "cline_read_date": 1772501244978,
+      "cline_edit_date": 1772501244978,
+      "user_edit_date": null
+    },
+    {
+      "path": "httpstat.py",
+      "record_state": "stale",
+      "record_source": "user_edited",
+      "cline_read_date": 1772501244978,
+      "cline_edit_date": 1772501244978,
+      "user_edit_date": 1772501252745
+    },
+    {
+      "path": "httpstat.py",
+      "record_state": "active",
+      "record_source": "cline_edited",
+      "cline_read_date": 1772501267341,
+      "cline_edit_date": 1772501267341,
+      "user_edit_date": 1772501252745
+    }
+  ],
+  "model_usage": [
+    {
+      "ts": 1772501173447,
+      "model_id": "local-120b",
+      "model_provider_id": "openai",
+      "mode": "act"
+    }
+  ],
+  "environment_history": [
+    {
+      "ts": 1772501173445,
+      "os_name": "linux",
+      "os_version": "6.8.0-101-generic",
+      "os_arch": "x64",
+      "host_name": "Cline CLI - Node.js",
+      "host_version": "2.5.0",
+      "cline_version": "3.67.1"
+    }
+  ]
+}
